@@ -1,0 +1,3 @@
+[submodule "SleepDisorderPrediction-frontend"]
+	path = SleepDisorderPrediction-frontend
+	url = https://github.com/hasika09/SleepDisorderPrediction-frontend.git
